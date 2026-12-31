@@ -10,9 +10,10 @@ body{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #1F2937;
     color: #F9FAF8;
     padding: 32px;
+    max-width: 800px;
+    flex:1;
 }
 
 .header ul{
@@ -29,10 +30,10 @@ body{
 }
 
 .hero {
-    background-color: #1F2937;
     display: flex;
     padding: 32px;
     gap: 16px;
+    max-width: 800px;
 }
 
 .hero h1{
@@ -56,18 +57,19 @@ button {
 }
 
 img {
-    width: 600px;
+    width: 500px;
 }
 
-.cards-container {
+.cards-section {
     display: flex;
     flex-direction: column;
     align-items: center;
     padding: 32px;
     color: #1F2937;
+    max-width: 800px;
 }
 
-.cards-container h1{
+.cards-section h1{
     font-size: 36px;
     font-weight: 900;
 }
@@ -88,4 +90,37 @@ img {
     width: 200px;
     object-fit: cover;
     border-radius: 16px;
+}
+
+.quote-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px;
+    max-width: 800px;
+}
+
+.gray-bg {
+    background-color: #E5E7EB;
+}
+
+.blue-bg {
+    background-color: #1F2937;
+}
+
+.quote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.quote-author {
+    align-self: flex-end;
+    font-weight: 800;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
 }
