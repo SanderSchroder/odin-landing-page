@@ -135,11 +135,16 @@ img {
     font-size: 18px;
 }
 
-.call-to-action-txt * {
+.call-to-action-txt h1,
+.call-to-action-txt p {
     display: flex;
     flex-direction: column;
     margin: 0;
     padding: 0;
+}
+
+.call-to-action-txt h1 {
+    font-size: 24px;
 }
 
 .call-to-action button {
